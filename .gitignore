@@ -1,0 +1,11 @@
+# Secrets: contains DB username and password
+/Ecommerce sts/src/main/resources/application.properties
+
+# Build output (also holds a copy of application.properties)
+/Ecommerce sts/target/
+
+# IDE files
+/Ecommerce sts/.idea/
+
+# Local code-statistics output (exposes local Windows path)
+/Ecommerce/.VSCodeCounter/
